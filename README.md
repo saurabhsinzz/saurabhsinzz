@@ -2,7 +2,7 @@
 
 I'm a Full-Stack Engineer based in India, focused on building production-ready, real-time web applications and AI tools.
 
-- 🔭 I’m currently building **[Synthsynd World](https://github.com/saurabhsinzz/synthsynd-world)** (an AI Agent Marketplace).
+- 🔭 I’m currently building an AI Agent Marketplace.
 - ⚡ Fun fact: I just built a fully functional X (Twitter) clone using Next.js and Supabase. Check it out **[here](https://github.com/saurabhsinzz/koko-app)**.
 
 #### 🛠️ Tech Stack
